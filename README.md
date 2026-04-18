@@ -185,3 +185,6 @@ sudo rm $(which pchaind)
 sudo rm -rf $HOME/.pchain
 sed -i "/PUSH_/d" $HOME/.bash_profile
 ```
+
+
+
